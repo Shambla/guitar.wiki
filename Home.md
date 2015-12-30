@@ -9,4 +9,30 @@ Features:
 * Videos
 * Calendar
 * Donations
-* Links
+* Links & contact me page
+* What services do I provide? What kinds of people should be contacting me or am I trying to meet?
+(But I'm looking for pretty much everything:
+I am seeking: 
+
+-Other musicians to network with, collaborate, learn from and enjoy their music
+
+-Art lovers (philanthropists, donors, supporters of the arts, or simply people who enjoy listening to music)
+
+-Music education opportunities
+
+-Masterclass opportunities
+
+-Those in need of having their music recorded, mixed and mastered
+
+-Those in need of a studio guitarist
+
+-Those in need of music entertainment
+
+-Composers who compose music involving the guitar who wish to have their music 
+performed/premiered
+
+-Sheet music publication for me 
+
+-Marketing and promotion for me
+
+
