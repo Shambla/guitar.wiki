@@ -10,7 +10,7 @@ Features:
 * Calendar
 * Donations
 * Links & contact me page
-* What services do I provide? What kinds of people should be contacting me or am I trying to meet?
+* What services do I provide? What kinds of people should be contacting me or am I trying to meet? What are my goals?
 (But I'm looking for pretty much everything:
 I am seeking: 
 
@@ -26,7 +26,7 @@ I am seeking:
 
 -Those in need of a studio guitarist
 
--Those in need of music entertainment
+-Those in need of classical guitar performance such as weddings, restaurants, etc...
 
 -Composers who compose music involving the guitar who wish to have their music 
 performed/premiered
@@ -34,5 +34,4 @@ performed/premiered
 -Sheet music publication for me 
 
 -Marketing and promotion for me
-
 
